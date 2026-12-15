@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="url server">
+
+        <h1>Health Details Form</h1>
+
+        <fieldset>
+
+        <legend>Personal Information</legend>
+
+        <label for="name">Full Name:</label>
+        <input type="text" name="fname" id="name">
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" name="DOB" id="dob">
+        <br><br>
+
+        <label for="gender">Gender:</label>
+            <select name="gender" id="gender">
+                <option value="male">Male</option>
+                 <option value="female">Female</option>
+                  <option value="other">Other</option>
+            </select>
+        <br>
+        <br>
+
+       <label for="contacts">Phone Number:</label>
+        <input type="tel" id="contacts" name="Contacts">
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Medical History</legend>
+            <label for="bloodgroup">Blood Group: </label>
+            <select name="bloodgroup" id="bloodgroup">
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="O-">O-</option>
+                <option value="O+">O+</option>
+                <option value="AB+">AB+</option>
+            </select>
+
+            <br>
+           <p>Do you wear glasses or contact lenses? <br>
+
+            <input type="radio" name="confirmation" id="yes" value="yes">
+            <label for="yes">Yes</label>
+            <br>
+
+        <input type="radio" name="confirmation" id="no" value="no">
+        <label for="no">No</label>
+            </p>
+
+           <label for="conditions">Pre-existing Conditions:</label><br>
+        <textarea id="conditions" name="conditions" rows="4" cols="60"
+          placeholder="List any pre-existing medical conditions"></textarea>
+          <br><br>
+            
+          <label>Allergies:</label><br>
+
+        <input type="checkbox" id="pollen" name="allergies" value="Pollen">
+        <label for="pollen">Pollen</label><br>
+
+        <input type="checkbox" id="peanuts" name="allergies" value="Peanuts">
+       <label for="peanuts">Peanuts</label><br>
+
+        <input type="checkbox" id="latex" name="allergies" value="Latex">
+        <label for="latex">Latex</label><br>
+
+        <input type="checkbox" id="none" name="allergies" value="None">
+        <label for="none">None</label>
+        <br><br>
+
+
+        <label for="conditions">Current Medications:</label><br>
+        <textarea id="conditions" name="conditions" rows="4" cols="60"
+          placeholder="List any current medications"></textarea>
+
+</fieldset>
+
+<fieldset>
+    <legend>Emergency Contact</legend>
+
+    <label for="name">Emergency Contact Name:</label>
+    <input type="text" name="name" id="name">
+    <br><br>
+    <label for="contact">Emergency Contact Phone:</label>
+    <input type="tel" name="contact" id="contact">
+    <br><br>
+    <label for="Rname">Relationship in Emergency Contact:</label>
+    <input type="text" name="Rame" id="Rame">
+</fieldset>
+<br>
+
+    <button>Submit</button>
+
+
+    </form>
+</body>
+</html>

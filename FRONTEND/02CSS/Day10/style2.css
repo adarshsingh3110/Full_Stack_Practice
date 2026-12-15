@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.box{
+   border-radius: 20px;
+   color: white;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+    width: 200px;
+    height: 200px;
+    font-size: 2rem;
+    background-color: red;
+    /* animation-name: Animation;
+    animation-duration: 4s;
+    animation-iteration-count: infinite; */
+    animation: Animation 1s infinite;
+}
+/* .box:hover{
+    transform: scale(1.5);
+   
+    transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+    border-radius: 50%;
+} */
+@keyframes Animation {
+  from {background-color: red;}
+  10%{background-color: yellow;}
+  50%{background-color: green;}
+  75%{background-color: purple;}
+  to {background-color: blue;}
+}

@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 40px;
+}
+html, body{
+    height: 100%;
+    width: 100%;  
+}
+main{
+   height: 100%;
+   width: 100%;
+   background-color: black;
+   display: grid;
+   grid-template-columns: 22% 5% 5% 27% 22%;
+   grid-template-rows: 29% 26% 7% 18% 19%;
+   grid-template-areas: 
+   "left-top top-center1 top-center1 top-center2 right-top"
+   "left-top center center center right-top" 
+   "left-bottom center center center right-top"
+   "left-bottom center center center right-bottom"
+   "left-bottom bottom-center1 bottom-center2 bottom-center2 right-bottom"
+   ;
+   gap: 2px;
+}
+.left-top{
+    background-color: royalblue;
+    grid-area: left-top;
+    border: 2px solid white;
+    border-radius: 20px;
+}
+.left-bottom{
+    background-color: coral;
+    grid-area: left-bottom;
+    border: 2px solid white;
+     border-radius: 20px;
+}
+
+.top-center1{
+    background-color: cadetblue;
+    grid-area: top-center1;
+    border: 2px solid white;
+     border-radius: 20px;
+}
+
+.top-center2{
+    background-color: cyan;
+    grid-area: top-center2;
+    border: 2px solid white;
+     border-radius: 20px;
+
+    
+}
+
+.center{
+    background-color: darkkhaki;
+    grid-area: center;
+    border: 2px solid white;
+     border-radius: 20px;
+}
+
+.bottom-center1{
+    background-color: darkseagreen;
+    grid-area: bottom-center1;
+    border: 2px solid white;
+     border-radius: 20px;
+
+}
+
+.bottom-center2{
+    background-color: indianred;
+    grid-area: bottom-center2;
+    border: 2px solid white;
+     border-radius: 20px;
+    
+}
+
+.right-top{
+    background-color: peru;
+    grid-area: right-top;
+    border: 2px solid white;
+     border-radius: 20px;
+
+}
+.right-bottom{
+    background-color: tan;
+    grid-area: right-bottom;
+    border: 2px solid white;
+     border-radius: 20px;
+
+}
+.circle{
+    height: 100%;
+    width: 50%;
+    background: radial-gradient(rgb(116, 55, 65),pink);
+    border-radius: 50%;
+    margin: auto;
+
+}
+

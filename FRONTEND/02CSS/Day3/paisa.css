@@ -1,0 +1,10 @@
+h1{
+    font-style: normal;
+    text-transform: lowercase;
+}
+p{
+    line-height: 30px;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+
+}

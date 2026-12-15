@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Netflix Clone</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* ================= GLOBAL ================= */
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Poppins',sans-serif;
+            background:black;
+        }
+
+        /* ================= HERO SECTION ================= */
+
+        .hero{
+
+            height:100vh;
+
+            background-image:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600");
+
+            background-size:cover;
+            background-position:center;
+
+            position:relative;
+        }
+
+        /* ================= OVERLAY ================= */
+
+        .overlay{
+
+            position:absolute;
+
+            top:0;
+            left:0;
+
+            width:100%;
+            height:100%;
+
+            background:rgba(0,0,0,0.7);
+
+        }
+
+        /* ================= NAVBAR ================= */
+
+        nav{
+
+            display:flex;
+
+            justify-content:space-between;
+            align-items:center;
+
+            padding:25px 60px;
+
+            position:relative;
+            z-index:2;
+
+        }
+
+        .logo{
+
+            color:#E50914;
+
+            font-size:42px;
+            font-weight:700;
+
+        }
+
+        nav button{
+
+            background:#E50914;
+
+            color:white;
+
+            border:none;
+
+            padding:10px 20px;
+
+            border-radius:5px;
+
+            font-size:16px;
+
+            cursor:pointer;
+
+            transition:0.3s;
+
+        }
+
+        nav button:hover{
+
+            background:#c11119;
+
+        }
+
+        /* ================= CONTENT ================= */
+
+        .content{
+
+            position:relative;
+            z-index:2;
+
+            color:white;
+
+            height:80vh;
+
+            display:flex;
+            flex-direction:column;
+
+            justify-content:center;
+            align-items:center;
+
+            text-align:center;
+
+            padding:20px;
+
+        }
+
+        .content h1{
+
+            font-size:70px;
+
+            max-width:800px;
+
+            line-height:1.2;
+
+        }
+
+        .content h3{
+
+            margin-top:20px;
+
+            font-size:28px;
+            font-weight:400;
+
+        }
+
+        .content p{
+
+            margin-top:25px;
+
+            font-size:20px;
+
+        }
+
+        /* ================= EMAIL BOX ================= */
+
+        .email-box{
+
+            margin-top:30px;
+
+            display:flex;
+
+            gap:10px;
+
+        }
+
+        .email-box input{
+
+            width:400px;
+
+            padding:18px;
+
+            background:rgba(0,0,0,0.6);
+
+            border:1px solid gray;
+
+            border-radius:5px;
+
+            color:white;
+
+            font-size:16px;
+
+            outline:none;
+
+        }
+
+        .email-box button{
+
+            padding:18px 30px;
+
+            background:#E50914;
+
+            color:white;
+
+            border:none;
+
+            border-radius:5px;
+
+            font-size:22px;
+
+            cursor:pointer;
+
+            transition:0.3s;
+
+        }
+
+        .email-box button:hover{
+
+            background:#c11119;
+
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width:768px){
+
+            nav{
+
+                padding:20px;
+
+            }
+
+            .logo{
+
+                font-size:30px;
+
+            }
+
+            .content h1{
+
+                font-size:42px;
+
+            }
+
+            .content h3{
+
+                font-size:22px;
+
+            }
+
+            .content p{
+
+                font-size:18px;
+
+            }
+
+            .email-box{
+
+                flex-direction:column;
+
+                width:100%;
+                align-items:center;
+
+            }
+
+            .email-box input{
+
+                width:100%;
+
+            }
+
+            .email-box button{
+
+                width:100%;
+
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <!-- Overlay -->
+
+        <div class="overlay"></div>
+
+
+
+        <!-- ================= NAVBAR ================= -->
+
+        <nav>
+
+            <div class="logo">
+                NETFLIX
+            </div>
+
+            <button>
+                Sign In
+            </button>
+
+        </nav>
+
+
+
+        <!-- ================= CONTENT ================= -->
+
+        <div class="content">
+
+            <h1>
+                Unlimited movies, TV shows and more
+            </h1>
+
+            <h3>
+                Watch anywhere. Cancel anytime.
+            </h3>
+
+            <p>
+                Ready to watch? Enter your email to create or restart your membership.
+            </p>
+
+
+
+            <!-- ================= EMAIL SECTION ================= -->
+
+            <div class="email-box">
+
+                <input type="email" placeholder="Email Address">
+
+                <button>
+                    Get Started >
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+React:- it is a frontend library of javaScript which runs on a spa(single page)
+it's a lightweight copy of real dom
+History:- facebook-2011(fax js) -officialy(2013-react js)
+Jordan walkey- real dom-expensive(chnage)
+react js - open source library 
+testing:- facebook news feed page -instagram 2015-frontend
+
+SPA- Single Page Application
+React: Real DOM(render tree) VS Virtual DOM(lightweight copy of our real dom)
+
+CDN:- content delivery network -links provide kisi bhi library and framework ki
+
+Real dom vs virtual dom me bahut difference hai
+react dom real dom ko batata hai ki element kaise rkhna hai
+
+RealDom  :- huge  - isko samjhane reactdom aata hai wo ye realdom ke element ko accept krta hai aur tree ka node bna deta hai
+ReactDOM.createRoot(RealDomElem)
+react-virtual dom - lightweight copy
+
+ESM - ES Module - ES6 
+javaScript - enable multiple scopes
+
+REACT-1
+-is a library of js used to create modern frontend
+-single page Application
+
+React -> RealDom + virtualDom -> reactdom
+
+Agar kuch update hota hai to
+updates:- <h1>hello</h1> - <h1>hello bhai</h1>
+Recounciliation : is a process for doing updation in react
+it runs in two phases:- 1.Render phase  2.Commit phase
+-its a process to updating realDom
+Render phase ke andar comparison hoga(comparison btw old VirtualDom vs new VirtualDom)-Diffing Algorithm
+Diffing Algorithm :- after comparison store updation 
+Commit phase: update the RealDom(data integerate)-Paint 
+
+Update in React:-
+Render Phase
+1.Recounciliation
+2.Creating New virtualDom
+3.comparison b/w old virtualDom vs New virtualDom
+4.Diffing Algorithm
+5.changes has been saved
+After realdom update, now new virtualDom created
+Commit Phase
+1.update the RealDom 
+Paint(Browser pe dikha dena) -> Result in UI
+
+*Jitni baar changes karoge utni baar new virtualDom create hogi
+*fir wo old se compare hogi and realdom update hoga and old virtualDom delte hoga
+
+React 2015 tak -> Recounciliation - stack engine follow  krta tha
+From 2016 -> entry hui Fiber ki it is new engine for updating React
+
+Stack engine:agar aapke nodes ke bich me kuch bhi mila change krne ko to phle change karunga fir niche jaane dunga
+Fiber engine:- optimized kr deta hai(changes ko side kr deta hai , aur niche wala process bhi chalu rkhta hai)
+
+JS ka Playstore(Package Manager) - npm(node package manager)
+
+npm - Package.JSON- index.html -nhi janta hai
+
+vite-> Build tool-bundler-rollup/esbuild, 
+compiler-transpilers-babel, builds-rolldown vitebundler
+
+dependicies:- after deployment used
+
+dev-dependicies-> only in development(project banane tk)
+
+vite-> version 7  vs version 8
+-npm run dev - vite compile karega - bundle banyega - transpile-babel- execute-RDOM -update
+babel - compiler of js(transpile)
+
+HTML-Script.src(src/main.jsx)
+
+jsx- javascript xml - markup language-html
+
+components:- function & functional components
+Rules of components:-
+1.File ka first letter uppercase me likho(not mandatory)
+2.Function ka bhi 1st letter uppercase
+3.call elements jaise hoga
+About-<About/>
+props =/ arguments
+props->blank object
+
+export default:- global export - kisi bhi naam se import kr skte ho
+
+export:- pure object se 1 value export krta hai and uska naam import krte waqt same hona chaiye
+
+javaScript:- *global scope -function scope -block scope - scope chain - shadowing
+
+reload:- pura zero se start hona
+
+rerender:- sirf refresh hona data reset nhi hoga
+
+Hooks:- React hooks - react ko react banata hai
+
+useState:- hooks
+[state-actual value,setState-function jo state ko update krta hai, pure app ko re-render krta hai]
+
+setfunction ke 2 kaam hai:- 1.khudki stae update krna
+2.parent functional component re-render karega
+
+setfunction has rules:-
+1.agar same value hogi to no re render and no update
+re-render krta hai comp. ko -update krta hai state ko
+jitni baar call karenge utni baar re-render karega
+
+[flag, setf] = useState(true)
+button onclick = {()=>self(true)} :- no re render
+button onclick = {()=>self(false)} :- 1
+
+Batching:- same setfunction calls ko batch krdeta hai
+
+setfunction ke andar previous-prev-current state
+hmr - hot module replacement - project ko monitor krna - everytime rebuild the tree-bundlers
+
+useState - user, set = us(r)
+useState are immutable
+
+immutable :-(primitive) original value change nhi ho skti, aur update bhi nhi ho skti
+mutable:-(reference)
+
+Form Handling:-
+
+input handling:- 3 approaches -
+1.brute force :- jitni input utni state
+2.better:- useState me object ka use kro(1 state me done)
+3.optimal:-
+
+react hook-form
+
+props hamesa parent to child hi jata hai
+
+RealDom -> document.createElement -Event
+VirtualDom-> React.createElement -Synthetic event
+
+useRef -> hook uses to fetch realDom element
+
+hamesha form me 2 way binding krna jaruri nhi hota
+
+localStorage:-its a permanent storage of our Browser
+-maximum ~ 5 mb (string data ko hold krta hai)
+
+localStorage is only stores data in string format
+but what if we want to store array , objects and any other data-?
+-JSON-> JavaScript object Notation -This is a formatter
+
+DSM:- Data Sharing Manager:- context API
+GSM:- Global State Manager:- redux zustand
+
+Context API :- 
+1.Make a folder name as context
+2.create your context(store)-> createContext()
+3.Make your ContextProvider:-
+-make a ContextProvider function which accepts a children
+-return <MyStore.Provider>{children}</My.Provider>
+4.Hold your data inside ContextProvider
+5.Pass value prop and pass the data.
+6.wrap your main single function component in Main.jsx

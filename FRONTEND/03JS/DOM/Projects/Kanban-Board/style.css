@@ -1,0 +1,209 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: #f4f6f9;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* Header */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1{
+    font-size: 32px;
+    color: #333;
+}
+
+#addTaskBtn{
+    padding: 12px 20px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#addTaskBtn:hover{
+    background: #4338ca;
+}
+
+/* Board */
+
+.board{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+/* Column */
+
+.column{
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px;
+    min-height: 500px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.column h2{
+    text-align: center;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* Cards Container */
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+/* Modal */
+
+.modal{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden{
+    display: none;
+}
+
+.modal-content{
+    width: 400px;
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    position: relative;
+}
+
+.modal-content h2{
+    margin-bottom: 20px;
+}
+
+.modal-content form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.modal-content input,
+.modal-content textarea,
+.modal-content select{
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.modal-content textarea{
+    resize: none;
+    height: 100px;
+}
+
+.modal-content button[type="submit"]{
+    padding: 12px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#closeModal{
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+}
+.card{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+    margin-bottom: 10px;
+}
+
+.card p{
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.card small{
+    background: #4f46e5;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 5px;
+}
+.delete-btn{
+
+    margin-top:10px;
+
+    border:none;
+
+    background:#ef4444;
+
+    color:white;
+
+    padding:8px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+.delete-btn:hover{
+
+    background:#dc2626;
+
+}
+.edit-btn{
+
+    margin-top:10px;
+    margin-right:10px;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:8px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+}
+
+.edit-btn:hover{
+
+    background:#1d4ed8;
+}

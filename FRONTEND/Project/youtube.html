@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Clone</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background-color:#f1f1f1;
+    }
+
+    /* HEADER */
+
+    .header{
+      width:100%;
+      background-color:white;
+      padding:15px;
+      border-bottom:1px solid #ccc;
+    }
+
+    .logo{
+      display:inline-block;
+      width:20%;
+      vertical-align:middle;
+    }
+
+    .logo h1{
+      color:red;
+      font-size:32px;
+    }
+
+    .search-box{
+      display:inline-block;
+      width:55%;
+      text-align:center;
+      vertical-align:middle;
+    }
+
+    .search-box input{
+      width:70%;
+      padding:10px;
+      border:1px solid gray;
+      border-radius:20px;
+      font-size:16px;
+    }
+
+    .search-box button{
+      padding:10px 18px;
+      border:none;
+      background-color:red;
+      color:white;
+      border-radius:20px;
+      cursor:pointer;
+    }
+
+    .profile{
+      display:inline-block;
+      width:20%;
+      text-align:right;
+      vertical-align:middle;
+    }
+
+    .profile img{
+      width:45px;
+      height:45px;
+      border-radius:50%;
+    }
+
+    /* VIDEO SECTION */
+
+    .container{
+      padding:20px;
+      text-align:center;
+    }
+
+    .video-card{
+      width:30%;
+      background-color:white;
+      display:inline-block;
+      margin:10px;
+      border-radius:10px;
+      overflow:hidden;
+      vertical-align:top;
+      text-align:left;
+    }
+
+    iframe{
+      width:100%;
+      height:220px;
+      border:none;
+    }
+
+    .video-info{
+      padding:15px;
+    }
+
+    .video-info h3{
+      margin-bottom:8px;
+      font-size:18px;
+    }
+
+    .video-info p{
+      color:gray;
+      font-size:14px;
+      margin-bottom:5px;
+    }
+
+    .video-card:hover{
+      transform:scale(1.03);
+      transition:0.3s;
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <!-- HEADER -->
+
+  <div class="header">
+
+    <div class="logo">
+      <h1>YouTube</h1>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <button>Search</button>
+    </div>
+
+    <div class="profile">
+      <img src="https://i.pravatar.cc/100" alt="">
+    </div>
+
+  </div>
+
+  <!-- VIDEOS -->
+
+  <div class="container">
+
+    <div class="video-card">
+
+      <iframe 
+      src="https://www.youtube.com/embed/HcOc7P5BMi4">
+      </iframe>
+
+      <div class="video-info">
+        <h3>HTML Full Course</h3>
+        <p>CodeWithHarry</p>
+        <p>1M views • 2 days ago</p>
+      </div>
+
+    </div>
+
+    <div class="video-card">
+
+      <iframe 
+      src="https://www.youtube.com/embed/ESnrn1kAD4E">
+      </iframe>
+
+      <div class="video-info">
+        <h3>CSS Tutorial</h3>
+        <p>Apna College</p>
+        <p>500K views • 5 days ago</p>
+      </div>
+
+    </div>
+
+    <div class="video-card">
+
+      <iframe 
+      src="https://www.youtube.com/embed/BGTx91t8q50">
+      </iframe>
+
+      <div class="video-info">
+        <h3>JavaScript Course</h3>
+        <p>Thapa Technical</p>
+        <p>900K views • 1 week ago</p>
+      </div>
+
+    </div>
+
+    <div class="video-card">
+
+      <iframe 
+      src="https://www.youtube.com/embed/ZxKM3DCV2kE">
+      </iframe>
+
+      <div class="video-info">
+        <h3>Java DSA Playlist</h3>
+        <p>Programming World</p>
+        <p>700K views • 4 days ago</p>
+      </div>
+
+    </div>
+
+    <div class="video-card">
+
+      <iframe 
+      src="https://www.youtube.com/embed/l1EssrLxt7E">
+      </iframe>
+
+      <div class="video-info">
+        <h3>MERN Stack Tutorial</h3>
+        <p>Code Help</p>
+        <p>300K views • 8 days ago</p>
+      </div>
+
+    </div>
+
+    <div class="video-card">
+
+      <iframe 
+      src="https://www.youtube.com/embed/VlPiVmYuoqw">
+      </iframe>
+
+      <div class="video-info">
+        <h3>Responsive Website</h3>
+        <p>Frontend Master</p>
+        <p>600K views • 3 days ago</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

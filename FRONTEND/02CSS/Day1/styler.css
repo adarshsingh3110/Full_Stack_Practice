@@ -1,0 +1,20 @@
+/* *{
+    background-color: aqua;
+    color: brown;
+} */
+
+/* h1, h2, p{
+    color: blue;
+    background-color: goldenrod;
+} */
+ /* h2[draggable="true"]{
+    background-color: blue;
+ } */
+
+ /* section p{
+    background-color: blueviolet;
+ } */
+
+ section > p {
+    background-color: aqua;
+ }

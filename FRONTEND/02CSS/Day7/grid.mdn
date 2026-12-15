@@ -1,0 +1,47 @@
+display: grid; lagate hi container grid ban jata hai.
+Grid = rows + columns ka layout system.
+Flexbox mostly 1D (sirf row ya column) ke liye hota hai, Grid 2D (row + column dono) control karta hai.
+2. grid-template-columns:-
+Columns banata hai.
+fr unit:-
+Available space divide karta hai.
+repeat():-
+Same cheez baar baar likhne se bachata hai.
+grid-template-rows:-
+Rows define karta hai.
+gap:-Rows aur columns ke beech spacing.
+grid-auto-rows:-Agar extra rows ban rahi hain to unki size.
+grid-auto-columns:-Extra columns ki size.
+grid-auto-flow:-Extra items kis direction me place hon.
+justify-content:-Pure grid ko horizontal move karta.
+align-content:-Pure grid vertical move.
+place-content:-Shortcut.
+justify-items:-Grid ke andar items ko horizontal align.
+align-items:-Items vertical align.
+place-items:-Shortcut.
+grid-column:-Item kitni columns le.
+grid-row:-Rows merge.
+grid-area:-Ek hi line me row+column.
+grid-template-areas:-Naam dekar layout banana.
+minmax():-Minimum aur maximum size.
+auto-fit:-Space ke hisab se fit.
+auto-fit → stretch karta.
+auto-fill → empty columns rakhta.
+Grid yaad rakhne ka short formula
+Container wale:
+display
+template
+gap
+justify
+align
+place
+auto
+
+Item wale:
+grid-column
+grid-row
+grid-area
+justify-self
+align-self
+
+gtc, gtr, justify, align,fr,repeat,span

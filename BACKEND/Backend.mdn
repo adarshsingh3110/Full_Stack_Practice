@@ -1,0 +1,50 @@
+Backend:-it handles all the operation behind the scene
+
+server ek cpu/gpu hai
+
+Node js - runtime environment extract from browser
+
+expressjs:- Fast, unopinionated minimalist web framework for node.js
+
+protocol:- set of rules
+
+http :- hyper text transfer protocol(request, response)
+
+request:- acceptance any API
+response:- response to that API(send) send the output/message 
+
+protocol:-http:- (req, res)
+https- secure (req,res)
+FTP- File transfer protocol (req, file, call back)
+SMTP- simple mail transfer protocols(from , to subject, messages)
+web- socket(socket.io) - two way communication - use in chats, video calls(web Rtc),voice calls.
+
+Methods:-
+REST API'S:- Representational state transfer:- 
+GET :- send data (Database)
+POST:-create/saves something(DB)
+PUT/PATCH :- update something(DB)
+DELETE:- delete anything(DB)
+
+express.json middleware for accepting body
+req:- it accept frontend data
+body :- (frontend se bheja hua data) formdata
+query :- search(extra data in path) pagination(limit & skip)
+params:- dynamic url /product/id
+file/files :- FTP - Media transfer
+
+Postmann - virtual frontend - use for testing and running API'S
+
+crud:-
+c-post r-get u-put/PATCH d-delete
+
+Database:-
+data-management, safe, save, easily accessible to owner
+two types:-
+1.Relational:- sequence, tabular form, structured:-sql, mysql,postgresql
+2.Non-Relational:- jumbled form with unique identity(Json) :- MongoDB, graphsql, prisma
+
+MongoDB is a company
+-DB :- storage
+-Atlas:- storage provider
+-GUI:- compass  visualization

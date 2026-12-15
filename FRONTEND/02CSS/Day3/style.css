@@ -1,0 +1,24 @@
+h1{
+    background-color: chocolate;
+    
+}
+/* #first_id{
+    background-color: blueviolet;
+} */
+/* .first_class{
+    background-color: chartreuse;
+} */
+/* h1[draggable="true"]{
+    background-color: brown;
+} */
+
+/* body h1{
+    background-color: bisque;
+}
+
+body > h1{
+    background-color: black;
+} */
+ body{
+    background-color: aqua;
+ }

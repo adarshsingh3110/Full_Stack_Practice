@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f4f4f4;
+}
+
+/* Header */
+
+header{
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1{
+    font-size: 32px;
+}
+
+/* Navigation Buttons */
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px;
+}
+
+.buttons button{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.buttons button:hover{
+    background: #2980b9;
+    transform: scale(1.05);
+}
+
+/* Sections */
+
+section{
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    margin-bottom: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,.15);
+}
+
+/* Hide Sections */
+
+#viewSection,
+#dashboardSection{
+    display: none;
+}
+
+/* Form */
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input,
+form select{
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+form button{
+    padding: 12px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+form button:hover{
+    background: darkgreen;
+}
+
+/* Product Cards */
+
+#productContainer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+}
+
+.product-card{
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    transition: .3s;
+}
+
+.product-card:hover{
+    transform: translateY(-5px);
+}
+
+.product-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-info{
+    padding: 15px;
+}
+
+.product-info h3{
+    margin-bottom: 10px;
+}
+
+.product-info p{
+    margin: 6px 0;
+}
+
+.actions{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.edit-btn{
+    background: orange;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn{
+    background: red;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Dashboard */
+
+.stats{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    flex: 1;
+    min-width: 220px;
+    background: #3498db;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card h3{
+    margin-bottom: 15px;
+}
+
+.card p{
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .buttons{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .buttons button{
+        width: 250px;
+    }
+
+    .stats{
+        flex-direction: column;
+    }
+
+}

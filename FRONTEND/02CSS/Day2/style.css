@@ -1,0 +1,15 @@
+h1{
+    color: rgb(15, 97, 10, 0.9);
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 45px;
+    
+}
+
+
+/* Name ke sath */
+h3{
+    color:#1438a2;
+}
+p{
+    color: hsl(310, 50%, 50%)
+}

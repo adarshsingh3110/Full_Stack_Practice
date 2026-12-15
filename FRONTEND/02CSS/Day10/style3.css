@@ -1,0 +1,39 @@
+
+a:link{
+    color: green;
+}
+a:visited{
+    color: goldenrod;
+}
+a:hover{
+    font-size: 50px;
+    color: rebeccapurple;
+}
+a:active{
+    border: 2px solid black;
+}
+input:focus{
+    background: yellow;
+}
+.list li:first-child{
+    color: blueviolet;
+}
+li:last-child{
+    color: brown;
+}
+li:nth-child(1n){
+    color: blue;
+}
+
+h1::before{
+    content: 'This is ';
+    color: lightsalmon;
+}
+h1::after{
+    content: ' and it is important ';
+    color: lightseagreen;
+}
+p::selection{
+    background: black;
+    color: green;
+}

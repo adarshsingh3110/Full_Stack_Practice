@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 40px;
+}
+html, body{
+    height: 100%;
+    width: 100%;  
+}
+main{
+   height: 100%;
+   width: 100%;
+   background-color: black;
+   display: grid;
+   gap: 8px;
+   grid-template-columns: 20% 80%;
+   grid-template-rows: 100px calc(100% - 200px) 100px;
+  grid-template-areas: "header header header"
+  "aside section section"
+  "footer footer footer";
+  
+}
+
+header{
+    background-color: royalblue;
+    grid-area: header;
+}
+aside{
+    background-color: palevioletred;
+    grid-area: aside;
+}
+section{
+    background-color: palegoldenrod;
+    grid-area: section;
+}
+footer{
+    background-color: paleturquoise;
+    grid-area: footer;
+}
+

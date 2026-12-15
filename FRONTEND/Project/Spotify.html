@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spotify Clone UI</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+  <style>
+
+    /* ================= GLOBAL ================= */
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      background:#121212;
+      color:white;
+      overflow:hidden;
+    }
+
+    .container{
+      display:flex;
+      height:100vh;
+    }
+
+    /* ================= SIDEBAR ================= */
+
+    .sidebar{
+      width:260px;
+      background:black;
+      padding:25px;
+    }
+
+    .logo{
+      font-size:30px;
+      font-weight:700;
+      margin-bottom:40px;
+      color:#1DB954;
+    }
+
+    .menu{
+      list-style:none;
+    }
+
+    .menu li{
+      margin:25px 0;
+    }
+
+    .menu a{
+      text-decoration:none;
+      color:#b3b3b3;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .menu a:hover{
+      color:white;
+    }
+
+    /* ================= MAIN CONTENT ================= */
+
+    .main-content{
+      flex:1;
+      background:#181818;
+      padding:30px;
+      overflow-y:auto;
+    }
+
+    .topbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:40px;
+    }
+
+    .topbar h1{
+      font-size:32px;
+    }
+
+    .profile{
+      background:#282828;
+      padding:10px 20px;
+      border-radius:30px;
+      cursor:pointer;
+    }
+
+    /* ================= MUSIC GRID ================= */
+
+    .music-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#242424;
+      padding:20px;
+      border-radius:15px;
+      transition:0.3s;
+      cursor:pointer;
+      position:relative;
+    }
+
+    .card:hover{
+      background:#333;
+      transform:translateY(-8px);
+    }
+
+    .card img{
+      width:100%;
+      border-radius:12px;
+      margin-bottom:15px;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      font-size:20px;
+    }
+
+    .card p{
+      color:#b3b3b3;
+      font-size:14px;
+    }
+
+    /* Play Button */
+
+    .play-btn{
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      background:#1DB954;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      position:absolute;
+      right:20px;
+      bottom:95px;
+
+      opacity:0;
+      transition:0.3s;
+    }
+
+    .card:hover .play-btn{
+      opacity:1;
+      bottom:110px;
+    }
+
+    .play-btn i{
+      color:black;
+      font-size:20px;
+    }
+
+    /* ================= MUSIC PLAYER ================= */
+
+    .player{
+      position:fixed;
+      bottom:0;
+      left:0;
+
+      width:100%;
+      height:90px;
+
+      background:#181818;
+      border-top:1px solid #333;
+
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+
+      padding:0 30px;
+    }
+
+    /* Left */
+
+    .song-info{
+      display:flex;
+      align-items:center;
+      gap:15px;
+    }
+
+    .song-info img{
+      width:60px;
+      height:60px;
+      border-radius:10px;
+    }
+
+    .song-info h4{
+      font-size:16px;
+    }
+
+    .song-info p{
+      font-size:13px;
+      color:#b3b3b3;
+    }
+
+    /* Center */
+
+    .controls{
+      display:flex;
+      align-items:center;
+      gap:25px;
+      font-size:22px;
+    }
+
+    .controls i{
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .controls i:hover{
+      color:#1DB954;
+    }
+
+    .play-main{
+      font-size:38px;
+    }
+
+    /* Right */
+
+    .volume{
+      display:flex;
+      align-items:center;
+      gap:15px;
+    }
+
+    .volume input{
+      width:100px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width:900px){
+
+      .sidebar{
+        display:none;
+      }
+
+      .player{
+        flex-direction:column;
+        height:auto;
+        padding:15px;
+        gap:15px;
+      }
+
+      .main-content{
+        padding-bottom:150px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+      <div class="logo">
+        Spotify
+      </div>
+
+      <ul class="menu">
+
+        <li>
+          <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+        </li>
+
+        <li>
+          <a href="#"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+        </li>
+
+        <li>
+          <a href="#"><i class="fa-solid fa-book"></i> Your Library</a>
+        </li>
+
+        <li>
+          <a href="#"><i class="fa-solid fa-heart"></i> Liked Songs</a>
+        </li>
+
+      </ul>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+      <div class="topbar">
+
+        <h1>Trending Music</h1>
+
+        <div class="profile">
+          Adarsh
+        </div>
+
+      </div>
+
+
+
+      <!-- ================= MUSIC CARDS ================= -->
+
+      <div class="music-grid">
+
+        <!-- CARD 1 -->
+
+        <div class="card">
+
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=1200" alt="music">
+
+          <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+          </div>
+
+          <h3>Night Vibes</h3>
+
+          <p>Chill and relaxing music playlist.</p>
+
+        </div>
+
+
+
+        <!-- CARD 2 -->
+
+        <div class="card">
+
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1200" alt="music">
+
+          <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+          </div>
+
+          <h3>Top Hits</h3>
+
+          <p>Most played songs this week.</p>
+
+        </div>
+
+
+
+        <!-- CARD 3 -->
+
+        <div class="card">
+
+          <img src="https://images.unsplash.com/photo-1501612780327-45045538702b?q=80&w=1200" alt="music">
+
+          <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+          </div>
+
+          <h3>Workout Mix</h3>
+
+          <p>Boost your gym energy instantly.</p>
+
+        </div>
+
+
+
+        <!-- CARD 4 -->
+
+        <div class="card">
+
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?q=80&w=1200" alt="music">
+
+          <div class="play-btn">
+            <i class="fa-solid fa-play"></i>
+          </div>
+
+          <h3>LoFi Beats</h3>
+
+          <p>Perfect for coding and studying.</p>
+
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+
+
+  <!-- ================= MUSIC PLAYER ================= -->
+
+  <footer class="player">
+
+    <!-- LEFT -->
+
+    <div class="song-info">
+
+      <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=1200" alt="song">
+
+      <div>
+        <h4>Night Vibes</h4>
+        <p>Alan Walker</p>
+      </div>
+
+    </div>
+
+
+
+    <!-- CENTER -->
+
+    <div class="controls">
+
+      <i class="fa-solid fa-backward-step"></i>
+
+      <i class="fa-solid fa-circle-play play-main"></i>
+
+      <i class="fa-solid fa-forward-step"></i>
+
+    </div>
+
+
+
+    <!-- RIGHT -->
+
+    <div class="volume">
+
+      <i class="fa-solid fa-volume-high"></i>
+
+      <input type="range">
+
+    </div>
+
+  </footer>
+
+</body>
+</html>

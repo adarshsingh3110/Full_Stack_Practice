@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    padding: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+form{
+    width: 40%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+input{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 1px solid white;
+    outline: none;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: rgb(3,65,87);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: rgb(4,85,112);
+}
+
+/* ================= USERS ================= */
+
+.users{
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* ================= CARD ================= */
+
+.user_card{
+    width: 350px;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: #111;
+}
+
+/* ================= IMAGE ================= */
+
+.img_box{
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.img_box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ================= TEXT ================= */
+
+.text{
+    color: white;
+    margin-bottom: 10px;
+}
+
+.text h3{
+    font-size: 18px;
+    margin-bottom: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.text p{
+    font-size: 16px;
+    word-break: break-word;
+}
+.actions{
+    display: flex;
+    justify-content: space-between;
+}
+#edit{
+    background-color: darkorange;
+}
+#del{
+    background-color: darkred;
+}

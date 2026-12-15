@@ -1,0 +1,81 @@
+JAVA SCRIPT:-Scripting language
+1990s:- TBl- html http   (mosaic browser)-(Netscape Navigator) -Be-Mocha-Live script-java script
+JS?-Frontend,Backend, libraries(react angular express)
+    -Mobile, Desktop application,Dapps,robots
+
+Client side - load fast 
+Server side - better seoi
+
+console - print
+
+variables - var a -declaration
+
+Naming Rules:-
+1.Must start with a letter,_,or$.
+2.can contain letters, digits,_,$.
+3.Cannot start with a digit.
+4.Cannot use reserved keywords(let,if,function,etc.).
+5.Case-sensitive: age and Age are different variables.
+
+Naming Conventions (good style)
+1.Use camelCase for variables: firstName,totalAmount, userAge.
+2.Use UPPER_SNAKE_CASE for true constants: MAX_USERS,PI.
+3.Use meaningful names: let a = 5 is bad. let studentCount = 5 is good. 
+DATA TYPES:-z
+1.Primitive - immutable,
+-Number(10, 20.55,-10,99999999)
+-String('h', 'adarsh', 'hlo adarsh')
+-Boolean(true, false)
+-Undefined(a variable has been declared but not yet assigned a value)
+-null(nothing, is a primitive value that represents the intentional absence of any object value)
+-BigInt(number's range is 2^53-1 and beyond that is BigInt)
+-Symbol(it is used to create unique and immutable identifiers)
+2.Non - primitive(Reference)
+-Array
+-Object
+-Function
+
+alert - messsage deta hai
+confirm - sawal puchta hai haan ya naa?
+prompt -sawal puchta hai likh skte hai
+
++:- addition, concatination(do strings ko jodna)
+Binary operators:- 
+-arithmetic,logical,comparison,assignment,Bitwise,Increment and decrement,ternary
+
+Type Coercion:- the automatic or implicit conversion of values from one data type to another.
+-Implicit 
+-Explicit
+
+conditionals:-
+if(condition){
+    agar condition true hai to kya karna hai
+} else {
+    agar condition false hai to kya karna hai
+}
+
+Falsy:- 0, ""(empty string), null, undefined, NaN  document.all
+evertything else is truthy
+
+switch:- when you have many possible values for one variable, switch is often cleaner than long if-else chains.
+break:- usi time break kr dena
+
+var let const
+var:- value updation -function scoped
+let:- value updation -block scoped
+const:- No value updation -block scoped
+
+js - webapi:- -dom -console -location -history -local storage
+
+Functions:- accessable , reusable, systematic  -block of code.
+
+*Parameters vs Arguments:
+- Parameter = the placeholder in the definition (`name`) // receive
+- Argument = the actual value passed when calling (`"Aman"`) // pass or call
+
+Types of function:-
+Function declaration
+Function expression
+Arrow Function
+Anonyomous Function
+IIFE :- Immediately Invoked function expression

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kanban Board</h1>
+
+        <button id="addTaskBtn">
+            + Add Task
+        </button>
+    </header>
+
+    <main class="board">
+
+        <section class="column" data-status="todo">
+            <h2>Todo</h2>
+
+            <div class="cards"></div>
+        </section>
+
+        <section class="column" data-status="progress">
+            <h2>In Progress</h2>
+
+            <div class="cards"></div>
+        </section>
+
+        <section class="column" data-status="review">
+            <h2>Review</h2>
+
+            <div class="cards"></div>
+        </section>
+
+        <section class="column" data-status="done">
+            <h2>Done</h2>
+
+            <div class="cards"></div>
+        </section>
+
+    </main>
+    <!-- Modal -->
+
+<div class="modal hidden">
+
+    <div class="modal-content">
+
+        <h2>Add New Task</h2>
+
+        <form id="taskForm">
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Task Title"
+                required
+            >
+
+            <textarea
+                id="description"
+                placeholder="Task Description"
+            ></textarea>
+
+            <select id="priority">
+
+                <option value="Low">Low</option>
+
+                <option value="Medium">Medium</option>
+
+                <option value="High">High</option>
+
+            </select>
+
+            <button type="submit">
+                Add Task
+            </button>
+
+        </form>
+
+        <button id="closeModal">
+            ✖
+        </button>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

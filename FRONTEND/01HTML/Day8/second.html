@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <form action="url_server">
+
+        <fieldset>
+
+            <legend>IT JEE Registration form</legend>
+
+        <!-- Full Name -->
+        <label for="name">Full Name:</label>
+        <input type="text" name="fname" id="name">
+        <br><br>
+
+        <!-- Email -->
+         <label for="email">Email:</label>
+         <input type="email" name="Email" id="email">
+         <br><br>
+
+        <!-- phone -->
+         <label for="contact">Phone:</label>
+         <input type="tel" name="phone" id="contact">
+         <br><br>
+
+        <!-- password -->
+        <label for="pass">Password:</label>
+        <input type="password" name="password" id="pass">
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+
+        <input type="radio"id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio"id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio"id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <!-- DOB -->
+        <label for="date">DOB:</label>
+        <input type="date" id="date" name="DOB" min="2001-01-01" max="2005-12-31">
+        <br><br>
+
+        <!-- School Name -->
+        <label for="school">School Name:</label>
+        <input type="text" name="School" id="school">
+        <br><br>
+
+        <!-- Board -->
+         <label for="board">Board:</label>
+         <select name="Board" id="board">
+            <option value="" disabled selected>Select Your Board</option>
+            <option value="CBSE">CBSE</option>
+             <option value="ICSE">ICSE</option>
+              <option value="BSEB">BSEB</option>
+               <option value="UPMSP">UPMSP</option>
+         </select>
+
+         <br><br>
+
+         <!-- Year of Passing -->
+         <label for="year">Year of Passing:</label>
+         <input type="number" name="Year" id="year" min="2023" max="2025" >
+
+        <br><br>
+
+        <!-- Exam Center -->
+         <label for="center">Exam Center:</label>
+         <select name="Center" id="center">
+            <option value="" disabled selected>Select Exam Center</option>
+            <option value="Vadodara">Vadodara</option>
+            <option value="Anand">Anand</option>
+            <option value="Ahemdabad">Ahemdabad</option>
+            <option value="Surat">Surat</option>
+            <option value="Vapi">Vapi</option>
+            <option value="Nadiad">Nadiad</option>
+         </select>
+
+         <br><br>
+
+         <!-- Register Button -->
+
+         <button>Register</button>
+        
+
+         </fieldset>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Product Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>E-Commerce Product Manager</h1>
+    </header>
+
+    <!-- Navigation Buttons -->
+    <div class="buttons">
+        <button id="addBtn">➕ Add Product</button>
+        <button id="viewBtn">📦 View Products</button>
+        <button id="dashboardBtn">📊 Dashboard</button>
+    </div>
+
+    <!-- Add Product Section -->
+    <section id="addSection">
+
+        <h2>Add New Product</h2>
+
+        <form id="productForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Product Name"
+                required
+            >
+
+            <input
+                type="number"
+                id="price"
+                placeholder="Price"
+                required
+            >
+
+            <select id="category">
+
+                <option value="">Select Category</option>
+
+                <option>Electronics</option>
+                <option>Fashion</option>
+                <option>Shoes</option>
+                <option>Books</option>
+                <option>Accessories</option>
+
+            </select>
+
+            <input
+                type="number"
+                id="stock"
+                placeholder="Stock"
+                required
+            >
+
+            <input
+                type="text"
+                id="image"
+                placeholder="Image URL"
+                required
+            >
+
+            <button type="submit">
+                Add Product
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- View Products Section -->
+    <section id="viewSection">
+
+        <h2>All Products</h2>
+
+        <div id="productContainer">
+
+            <!-- Product Cards JavaScript se aayenge -->
+
+        </div>
+
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboardSection">
+
+        <h2>Dashboard</h2>
+
+        <div class="stats">
+
+            <div class="card">
+                <h3>Total Products</h3>
+                <p id="totalProducts">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Inventory Value</h3>
+                <p id="totalValue">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Out of Stock</h3>
+                <p id="outStock">0</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

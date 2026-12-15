@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins';
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+.container{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.container .rectangle{
+    position: relative;
+    width: 350px;
+    height: 200px;
+    margin: 15px;
+    background: radial-gradient(#ff8700, #fd970d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.container .rectangle .polygon-cover{
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 700px;
+    height: 200px;
+    transition: 0.5s;
+}
+.container .rectangle:hover .polygon-cover{
+    transform: translateX(50%);
+}
+.container .rectangle .polygon-cover .polygon{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #171717;
+    clip-path: polygon(10% 50%, 17% 0%, 83% 0%, 90% 50%, 83% 100%, 17% 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container .rectangle .polygon-cover .polygon .content{
+    color: wheat;
+    transform: translateX(-60%);
+    opacity: 0;
+    transition: 0.5s;
+    transition-delay: 0.3s;
+}
+.container .rectangle:hover .polygon-cover .polygon .content{
+    opacity: 1;
+}
+.container .rectangle .polygon-cover .polygon .content h4{
+    font-size: 12px;
+    line-height: 0;
+    margin-left: 15px;
+}
+.container .rectangle .polygon-cover .polygon .content ul{
+    margin-top: 30px;
+
+}
+.container .rectangle .polygon-cover .polygon .content li{
+    margin-left: 15px;
+    list-style: none;
+}
+.container .rectangle .polygon-cover .polygon .title{
+    position: absolute;
+    transform: translateX(20%) rotate(-90deg);
+    color: wheat;
+}
+.container .rectangle:hover .polygon-cover .polygon .title{
+    visibility: hidden;
+}
+.container .rectangle .hexagon-cover{
+    position: relative;
+    width: 180px;
+    height: 180px;
+    transform: translateX(35%);
+    transition: 0.6s;
+    transition-delay: 0.1s;
+    filter: drop-shadow(-15px 0 3px rgba(0,0,0,0.7));
+}
+.container .rectangle:hover .hexagon-cover{
+    transform: translateX(-45%);
+    filter: drop-shadow(15px 0 3px rgba(0,0,0,0.7));
+}
+.container .rectangle .hexagon-cover .hexagon{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #171717;
+    clip-path: polygon(25% 5%, 75% 5%, 100% 50%, 75% 95%, 25% 95%, 0% 50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container .rectangle .hexagon-cover .hexagon .img-case{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border: 10px solid rgba(253, 151, 13, 0.8);
+    border-radius: 50%;
+    overflow: hidden;
+}
+.container .rectangle .hexagon-cover .hexagon .img-case img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

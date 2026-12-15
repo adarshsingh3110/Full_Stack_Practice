@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+/* .box{
+   height: 200px;
+   width: 200px;
+   background-color: blueviolet; 
+   position: absolute;
+   animation-name: anime;
+   animation-duration: 4s;
+   animation-delay: 1s;
+}
+@keyframes  anime{
+    from{
+        left: 0;
+        background-color: red;
+        rotate: 0;
+        border-radius: 0;
+    }
+    to{
+        left: 70%;
+        background-color: darkmagenta;
+        border-radius: 50px;
+        rotate: 360deg;
+    }
+} */
+ /* img{
+    height: 250px;
+    position: absolute;
+    animation-name: dora;
+    animation-duration: 2s;
+    animation-delay: 1s;
+
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+    animation-timing-function: linear;
+ } */
+ /* img :hover{
+    animation-play-state: paused;
+ } */
+ /* @keyframes dora {
+    0%{
+        left:0;
+       
+        rotate: 0;
+    }
+    100%{
+        left:70%;
+        
+        rotate:360deg;
+
+    }
+    
+ } */
+.parent{
+    background-color: rgb(241, 103, 4);
+    display: flex;
+    
+  }
+h4{
+    background-color: gray;
+    padding: 15px;
+    font-size: 20px;
+
+    animation-name: sher;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes sher {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+    
+}
