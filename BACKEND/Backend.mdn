@@ -30,7 +30,7 @@ express.json middleware for accepting body
 req:- it accept frontend data
 body :- (frontend se bheja hua data) formdata
 query :- search(extra data in path) pagination(limit & skip)
-params:- dynamic url /product/id
+params:- dynamic url /product/id :- used to access dynamic value(req.params)
 file/files :- FTP - Media transfer
 
 Postmann - virtual frontend - use for testing and running API'S
