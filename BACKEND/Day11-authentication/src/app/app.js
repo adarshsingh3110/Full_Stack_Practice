@@ -1,5 +1,10 @@
 import express from 'express';
 import jwt from "jsonwebtoken";
+import userModel from '../models/User.model.js';
+import { authenticate } from '../middleware/auth.middleware.js';
+import bcrypt from "bcryptjs";
+import dotenv from 'dotenv';
+dotenv.config();
 
 const app = express();
 
@@ -11,29 +16,68 @@ app.get("/api", (req, res)=>{
     })
 })
 
-app.post("/api/auth/register",(req, res)=>{
+app.post("/api/auth/register", async (req, res)=>{
     const {email, name, password } = req.body
 
-    /**
-     save data to db
-     */
+    const user = await userModel.create({
+        email, name, password:await bcrypt.hash(password, 10)
+    })
 
     const token = jwt.sign(
         {
-        email,name
-
+        id:user._id
     },
-    "6c9dd00af42aba62bc5c292dab0c2f1a6abc254d9fbfa129a9aa25dda155fe7c8f0256eac9c9ff9217cb2d4ed54e8cd5f747f51745e77ced"
+    process.env.JWT_SECRET
 )
     res.status(201).json({
         message:"User Created Successfully",
         data:{
             user:{
-                 email, name
+                 email, name,
+                 id:user._id
             },
            token
         }
     })
+})
+
+app.get("/api/auth/me", authenticate, async (req, res)=>{
+    console.log(req.user)
+
+    res.status(200).json({
+        data:{
+            user: req.user
+        }
+    })
+})
+
+app.post("/api/auth/login", async(req, res)=>{
+
+    const { email, password} = req.body
+
+    const user = await userModel.findOne({
+        email
+    })
+   const isValidPassword = bcrypt.compare(password, user.password)
+   if(!isValidPassword){
+    return res.status(400).json({
+        message:"Invalid Email or Password"
+    })
+   }
+   const token = jwt.sign({
+    id:user._id
+   }, process.env.JWT_SECRET)
+
+   res.status(200).json({
+    message: "user loggedIn successfully",
+    data:{
+        user:{
+            email:user.email,
+            name:user.name
+        }
+    },
+    token
+   })
 })
 
 export default app;
